@@ -1,0 +1,77 @@
+/* Write your code here: */
+.hero {
+    background: url('./assets/space.jpg') no-repeat center center/cover;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+    padding-top: 225px;
+}
+
+.profile-img {
+    width: 180px;       /* size of circle */
+    height: 180px;
+    object-fit: cover;  /* crop image neatly */
+    border-radius: 50%; /* make it circular */
+    border: 4px solid #ffffffcc; /* optional border */
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.6);
+}
+
+.skill-circle {
+    width: 220px;          /* make all images same width */
+    height: 220px;         /* make all images same height */
+    object-fit: cover;     /* keeps the image from stretching */
+    border-radius: 50%;    /* makes the image circular */
+    border: 3px solid #ffffff50; /* optional nice glow border */
+}
+
+.skill-text {
+    padding-left: 30px;   /* adjust this number until alignment is perfect */
+}
+
+.hero-subtitle {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #002aff;
+    text-shadow: 0 0 8px #ffa60062, 0 0 15px #0d00ff;
+    letter-spacing: 1px;
+}
+
+.experience-section {
+    background: #11171e;
+    padding: 60px 0;
+}
+
+/* Brighter date text */
+.date-range {
+    color: #8fc7ff;   /* Light blue, high contrast */
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+/* Glow for job titles */
+.job-title {
+    color: #00ffe6;
+    text-shadow: 0 0 6px rgba(0, 255, 200, 0.45);
+}
+
+/* Experience description list */
+.experience-list {
+    color: #e0e0e0;
+    font-size: 1.15rem;
+    padding-left: 20px;
+}
+
+.experience-list li {
+    margin-bottom: 6px;
+}
+
+/* Image should roughly match text height */
+.experience-image {
+    height: 100%;
+    width: 100%;
+    object-fit: cover; /* keeps the image visually nice */
+    border-radius: 12px;
+}
